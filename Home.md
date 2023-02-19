@@ -4,7 +4,7 @@ Here we have written down everything you need to both understand the codebase of
 
 # Table of Contents
 
-- [Contribution Guide](https://github.com/chroline/handydocs/wiki/Contribution-Guide)
-  - Read this page if you are interested in contributing to the project.
 - [Code of Conduct](https://github.com/chroline/handydocs/wiki/Code-of-Conduct)
   - Read this page before contributing to the project.
+- [Contribution Guide](https://github.com/chroline/handydocs/wiki/Contribution-Guide)
+  - Read this page if you are interested in contributing to the project.
